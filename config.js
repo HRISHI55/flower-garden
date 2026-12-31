@@ -9,18 +9,18 @@ export const CFG = {
   photo: 'photo.jpg',
 
   // Shown before it starts: "For Priya" + "tap to open"
-  forName: 'you',
+  forName: 'Khadeeja ❤️',
 
   // The two caption lines. boldText is the highlighted part.
-  line1: 'POV: ',
-  boldText: 'she said flowers die too fast.',
-  line2: 'so I coded ones that can’t',
+  line1: 'To my Babyyyy ',
+  boldText: 'every flower reminds me of you.',
+  line2: 'because you make my world beautiful',
 
   // Appears at the very end
-  endLine: 'these ones never wilt',
+  endLine: 'My favourite flower will always be you ❤️'',
 
   // Your @name (leave '' for none)
-  handle: '',
+  handle: '@Hrishi',
 
   // Fine-tune the picture if needed
   zoom: 1,        // 1.2 = closer, 0.8 = further away
