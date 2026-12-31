@@ -17,7 +17,7 @@ export const CFG = {
   line2: 'because you make my world beautiful',
 
   // Appears at the very end
-  endLine: 'My favourite flower will always be you ❤️'',
+  endLine: 'My favourite flower will always be you ❤️',
 
   // Your @name (leave '' for none)
   handle: '@Hrishi',
