@@ -105,7 +105,7 @@ export async function loadPhoto() {
     k = Math.min(350 / (y1 - y0), (faces.length > 1 ? 520 : 350) / (x1 - x0));
   }
   k *= CFG.zoom;
-  const ox = PW / 2 - cx * k,
+  const ox = PW / 2 - cx * k + 25,,
     oy = (faces.length ? 365 : PH / 2) - cy * k - CFG.moveUp;
   const place = ([x, y]) => [x * k + ox, y * k + oy];
 
