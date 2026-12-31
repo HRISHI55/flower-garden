@@ -12,7 +12,7 @@ export const CFG = {
   forName: 'Khadeeja ❤️',
 
   // The two caption lines. boldText is the highlighted part.
-  line1: 'To my Babyyyy ',
+  line1: '',
   boldText: 'every flower reminds me of you.',
   line2: 'because you make my world beautiful',
 
